@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wolfenstein 3D 2026 REMAKE | nulis.co</title>
+  <meta name="description" content="2026 tribute remake of Wolfenstein 3D (1992) for Windows 11: 60 floors, Classic HD vs 2026 1024px textures, tactical AI, prisoner rescues, and 27 remastered tracks.">
+  <meta property="og:image" content="https://nulis.co/assets/games/wolf3d/title_screen.webp">
+  <link rel="icon" href="/assets/games/wolf3d/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="/" class="brand-link">
+        <img src="/assets/brand/mark_color.svg" alt="NulisBuild Mark">
+        <span>NULIS<span style="color: var(--cyan);">.CO</span></span>
+        <span class="brand-sub">Wolfenstein 3D 2026 REMAKE</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/">Home</a></li>
+        <li><a href="/games/" class="active">Games</a></li>
+        <li><a href="/products/">Products</a></li>
+        <li><a href="/desktopmanager/">DesktopManager</a></li>
+        <li><a href="https://www.ebay.co.uk/usr/nulisbuild" target="_blank" rel="noopener">Shop</a></li>
+        <li><a href="https://buymeacoffee.com/nulisbuild" target="_blank" rel="noopener" class="nav-cta">Support Me</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid" style="grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);">
+        <div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:1rem;">
+            <span class="badge badge-pink">2026 Remake</span>
+            <span class="badge badge-cyan">Windows 11+ &middot; Standalone</span>
+            <span class="badge badge-gold">1992 Classic Tribute</span>
+          </div>
+          <h1>Wolfenstein 3D <span class="grad-text">2026 REMAKE</span></h1>
+          <p class="hero-lead">
+            A ground-up tribute to the 1992 FPS pioneer. All 60 floors are built right into the game, paired with 1024px 2026 textures, tactical enemy AI, prisoner rescue companions, and instant visual switching.
+          </p>
+          <div class="btn-row">
+            <a href="#compare" class="btn btn-primary">Compare Original vs 2026</a>
+            <a href="https://buymeacoffee.com/nulisbuild" target="_blank" rel="noopener" class="btn btn-bmc">Support Me</a>
+            <a href="/games/" class="btn btn-ghost">&larr; All Games</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase gallery-source" style="padding: 0.65rem;" data-title="Wolfenstein 3D 2026 REMAKE" data-dark="true">
+          <img src="/assets/games/wolf3d/title_screen.webp" alt="Wolfenstein 3D 2026 REMAKE Title Screen" style="cursor:pointer;" data-open-gallery data-dark="true" data-title="Wolfenstein 3D 2026 REMAKE">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>1992 DOS Original vs 2026 Remake Comparison</h2>
+            <p>Drag the slider left or right to compare the 1992 DOS original in <strong>Episode 1 Floor 4</strong> against the 2026 remake, or preview the in-game Classic HD mode.</p>
+          </div>
+        </div>
+
+        <div class="compare-box" data-compare>
+          <div class="compare-controls">
+            <div class="compare-tabs">
+              <button type="button" class="compare-tab active"
+                data-before="/assets/games/wolf3d/orig_e1m4_door.webp"
+                data-after="/assets/games/wolf3d/remake_e1m4_door_2026.webp"
+                data-label-left="1992 DOS ORIGINAL"
+                data-label-right="2026 REMAKE (1024px)"
+                data-preset="50">E1M4 Doorway (1992 vs 2026)</button>
+              <button type="button" class="compare-tab"
+                data-before="/assets/games/wolf3d/orig_e1m4_corridor.webp"
+                data-after="/assets/games/wolf3d/remake_e1m4_corridor_2026.webp"
+                data-label-left="1992 DOS ORIGINAL"
+                data-label-right="2026 REMAKE (1024px)"
+                data-preset="50">E1M4 Wood Hall (1992 vs 2026)</button>
+              <button type="button" class="compare-tab"
+                data-before="/assets/games/wolf3d/corridor_classic.webp"
+                data-after="/assets/games/wolf3d/corridor_2026.webp"
+                data-label-left="IN-GAME CLASSIC HD"
+                data-label-right="IN-GAME 2026"
+                data-preset="50">In-Game Classic HD vs 2026 (E1M1)</button>
+            </div>
+            <span style="font-family:var(--font-mono); font-size:0.8rem; color:var(--text-muted);">Drag slider &harr; Original (left) vs 2026 Remake (right)</span>
+          </div>
+          <div class="compare-stage">
+            <img class="compare-before" src="/assets/games/wolf3d/orig_e1m4_door.webp" alt="Wolfenstein 3D 1992 DOS Original">
+            <img class="compare-after" src="/assets/games/wolf3d/remake_e1m4_door_2026.webp" alt="Wolfenstein 3D 2026 Remake">
+            <div class="compare-divider"></div>
+            <div class="compare-knob">&harr;</div>
+            <span class="compare-label left">1992 DOS ORIGINAL</span>
+            <span class="compare-label right">2026 REMAKE (1024px)</span>
+            <input type="range" class="compare-range" min="0" max="100" value="50" aria-label="Compare 1992 DOS Original vs 2026 Remake">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Key Features</h2>
+            <p>Built from scratch in Rust using egui and OpenGL.</p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="info-panel">
+            <span class="badge badge-cyan" style="margin-bottom:0.65rem;">Campaign &amp; AI</span>
+            <h3 style="margin-bottom:0.4rem;">60 Floors &amp; Dynamic Enemy AI</h3>
+            <p style="color:var(--text-muted); font-size:0.93rem;">Play through all 60 classic campaign floors built directly into the game. Enemies scale in reaction time, pursuit speed, and squad alerting across difficulty levels.</p>
+          </div>
+          <div class="info-panel">
+            <span class="badge badge-pink" style="margin-bottom:0.65rem;">Companions &amp; Rescue</span>
+            <h3 style="margin-bottom:0.4rem;">Prisoner Rescue &amp; Companions</h3>
+            <p style="color:var(--text-muted); font-size:0.93rem;">Discover hidden rescue rooms on every floor, free survivors, and bring armed allies along to fight beside you before evacuating them at the elevator.</p>
+          </div>
+          <div class="info-panel">
+            <span class="badge badge-gold" style="margin-bottom:0.65rem;">Tactical Systems</span>
+            <h3 style="margin-bottom:0.4rem;">Tactical Map, Radio Posts &amp; Grenades</h3>
+            <p style="color:var(--text-muted); font-size:0.93rem;">Drop route pins on the live tactical map, fast-travel between radio posts, respawn at checkpoints, and clear tough rooms with pulse grenades.</p>
+          </div>
+          <div class="info-panel">
+            <span class="badge badge-cyan" style="margin-bottom:0.65rem;">2026 Graphics</span>
+            <h3 style="margin-bottom:0.4rem;">High-Res Artwork &amp; Live Mode Switch</h3>
+            <p style="color:var(--text-muted); font-size:0.93rem;">Rebuilt walls, floors, and sprites at crisp HD resolutions up to 4K, with instant live switching between Classic and 2026 visuals.</p>
+          </div>
+          <div class="info-panel">
+            <span class="badge badge-pink" style="margin-bottom:0.65rem;">Clips &amp; Saves</span>
+            <h3 style="margin-bottom:0.4rem;">Instant Replay Clips &amp; Save Slots</h3>
+            <p style="color:var(--text-muted); font-size:0.93rem;">Capture recent gameplay moments straight to video during play, alongside multi-slot save files stored locally in your Saved Games folder.</p>
+          </div>
+          <div class="info-panel">
+            <span class="badge badge-gold" style="margin-bottom:0.65rem;">Audio &amp; Co-op</span>
+            <h3 style="margin-bottom:0.4rem;">Remastered Soundtrack &amp; 2-Player Co-op</h3>
+            <p style="color:var(--text-muted); font-size:0.93rem;">Remastered soundtrack and classic sound effects built right in, complete with local 2-player co-op support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="info-panel">
+          <h3 style="font-family:var(--font-display); font-size:1.35rem; margin-bottom:1rem;">Controls Reference</h3>
+          <table class="controls-table">
+            <thead>
+              <tr><th>Input</th><th>Action</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="kbd">W</span> <span class="kbd">A</span> <span class="kbd">S</span> <span class="kbd">D</span> / Mouse</td><td>Move, strafe, mouse look, Left-click fire, Right-click zoom</td></tr>
+              <tr><td><span class="kbd">Ctrl</span> / <span class="kbd">E</span> / <span class="kbd">F</span></td><td>Open doors, push secret walls, use radio posts &amp; levers</td></tr>
+              <tr><td><span class="kbd">T</span> / Middle Click</td><td>Talk to / recruit freed prisoners</td></tr>
+              <tr><td><span class="kbd">5</span> / <span class="kbd">G</span></td><td>Select / quick-throw pulse grenade</td></tr>
+              <tr><td><span class="kbd">M</span> / <span class="kbd">Tab</span></td><td>Tactical map (middle-click to pin) / Floor &amp; companion stats</td></tr>
+              <tr><td><span class="kbd">I</span></td><td>Save instant 720p30 gameplay replay clip</td></tr>
+              <tr><td><span class="kbd">F8</span> / <span class="kbd">F9</span> / <span class="kbd">F11</span></td><td>Resolution cap / Classic vs 2026 toggle / Fullscreen</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="info-panel gallery-source" data-title="Wolfenstein 3D 2026 REMAKE: Artwork &amp; Screenshots" data-dark="true">
+          <h3 style="font-family:var(--font-display); font-size:1.35rem; margin-bottom:1rem;">Artwork &amp; Screenshots</h3>
+          <div class="card-media" style="border-radius:12px; margin-bottom:0.85rem;">
+            <img class="card-main-photo" src="/assets/games/wolf3d/fortress.webp" alt="Fortress 2026 Artwork" style="cursor:pointer;" data-open-gallery data-dark="true" data-title="Wolfenstein 3D 2026 REMAKE: Artwork &amp; Screenshots">
+          </div>
+          <div class="thumb-strip" style="padding:0;">
+            <button type="button" class="thumb-btn active" style="background:#0d0a2a; width:82px; height:52px;" data-src="/assets/games/wolf3d/fortress.webp" data-alt="Fortress 2026 Key Art"><img src="/assets/games/wolf3d/fortress.webp" alt="Fortress"></button>
+            <button type="button" class="thumb-btn" style="background:#0d0a2a; width:82px; height:52px;" data-src="/assets/games/wolf3d/title_screen.webp" data-alt="Title Screen"><img src="/assets/games/wolf3d/title_screen.webp" alt="Title"></button>
+            <button type="button" class="thumb-btn" style="background:#0d0a2a; width:82px; height:52px;" data-src="/assets/games/wolf3d/menu_bg.webp" data-alt="Corridor Menu Background"><img src="/assets/games/wolf3d/menu_bg.webp" alt="Menu"></button>
+            <button type="button" class="thumb-btn" style="background:#0d0a2a; width:82px; height:52px;" data-src="/assets/games/wolf3d/remake_e1m4_door_2026.webp" data-alt="E1M4 Doorway 2026 Remake"><img src="/assets/games/wolf3d/remake_e1m4_door_2026.webp" alt="E1M4 Door"></button>
+            <button type="button" class="thumb-btn" style="background:#0d0a2a; width:82px; height:52px;" data-src="/assets/games/wolf3d/remake_e1m4_corridor_2026.webp" data-alt="E1M4 Wood Hall 2026 Remake"><img src="/assets/games/wolf3d/remake_e1m4_corridor_2026.webp" alt="E1M4 Hall"></button>
+            <button type="button" class="thumb-btn" style="background:#0d0a2a; width:82px; height:52px;" data-src="/assets/games/wolf3d/corridor_2026.webp" data-alt="E1M1 2026 Gameplay"><img src="/assets/games/wolf3d/corridor_2026.webp" alt="Gameplay 2026"></button>
+            <button type="button" class="thumb-btn" style="background:#0d0a2a; width:82px; height:52px;" data-src="/assets/games/wolf3d/door_2026.webp" data-alt="Steel Door 1024px"><img src="/assets/games/wolf3d/door_2026.webp" alt="Door 2026"></button>
+          </div>
+          <p style="color:var(--text-muted); font-size:0.86rem; margin-top:0.85rem;">Click any thumbnail to switch, or click the main preview to open full-screen zoom.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="support-card highlight">
+          <span class="badge badge-gold">Support the Project</span>
+          <h2 style="font-family:var(--font-display); font-size:1.75rem;">Follow &amp; Support Future Revivals</h2>
+          <p style="color:var(--text-muted);">If you enjoy this project and want to see more classic DOS game rebuilds, follow along on TikTok, YouTube, or Instagram, or buy me a coffee to help fund future work.</p>
+          <div class="btn-row">
+            <a href="https://buymeacoffee.com/nulisbuild" target="_blank" rel="noopener" class="btn btn-bmc">Support Me</a>
+            <a href="https://tiktok.com/@NulisBuild" target="_blank" rel="noopener" class="btn btn-ghost">TikTok</a>
+            <a href="https://youtube.com/@NulisBuild" target="_blank" rel="noopener" class="btn btn-ghost">YouTube</a>
+            <a href="https://instagram.com/nulisbuild/" target="_blank" rel="noopener" class="btn btn-ghost">Instagram</a>
+            <a href="/games/perestroika/" class="btn btn-ghost">See Perestroika 2026 &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="site-dialog" id="mediaDialog">
+    <div class="dialog-head">
+      <h3 id="dialogTitle">Preview</h3>
+      <button type="button" class="dialog-close" id="dialogClose" aria-label="Close">&times;</button>
+    </div>
+    <div class="dialog-body">
+      <div class="dialog-gallery">
+        <div class="dialog-main-img" id="dialogImgWrap">
+          <img id="dialogMainImg" src="" alt="">
+        </div>
+        <div class="thumb-strip" id="dialogThumbs" style="padding:0;"></div>
+        <p id="dialogNote" style="color:var(--text-muted); font-size:0.9rem;"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a href="/" class="brand-link">
+          <img src="/assets/brand/mark_color.svg" alt="NulisBuild" style="height:30px;">
+          <span>NULIS.CO</span>
+        </a>
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/games/">Games</a>
+          <a href="/games/perestroika/">Perestroika</a>
+          <a href="/products/">Products</a>
+          <a href="/desktopmanager/">DesktopManager</a>
+        </div>
+      </div>
+      <p class="footer-copy">&copy; 2026 NulisBuild.</p>
+    </div>
+  </footer>
+
+  <script src="/js/site.js"></script>
+</body>
+</html>
