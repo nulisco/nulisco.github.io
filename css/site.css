@@ -504,6 +504,10 @@ img {
   border-color: rgba(64, 224, 255, 0.45);
 }
 
+.card-cover-link {
+  position: static;
+}
+
 .card-cover-link::after {
   content: "";
   position: absolute;
@@ -511,9 +515,26 @@ img {
   z-index: 1;
 }
 
-.card-clickable .card-actions .btn:not(.card-cover-link) {
+.card-clickable .card-actions .btn {
   position: relative;
   z-index: 2;
+}
+
+.split-link {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50%;
+  z-index: 2;
+  transition: background 0.16s ease, box-shadow 0.16s ease;
+}
+
+.split-link.split-top { top: 0; }
+.split-link.split-bottom { bottom: 0; }
+
+.split-link:hover {
+  background: rgba(64, 224, 255, 0.12);
+  box-shadow: inset 0 0 0 2px rgba(64, 224, 255, 0.6);
 }
 
 .card-media {
