@@ -460,6 +460,27 @@ img {
   border-color: var(--border-glow);
 }
 
+.card-clickable {
+  position: relative;
+  cursor: pointer;
+}
+
+.card-clickable:hover {
+  border-color: rgba(64, 224, 255, 0.45);
+}
+
+.card-cover-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.card-clickable .card-actions .btn:not(.card-cover-link) {
+  position: relative;
+  z-index: 2;
+}
+
 .card-media {
   position: relative;
   background: #0d0a2a;
