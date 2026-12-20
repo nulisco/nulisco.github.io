@@ -674,108 +674,30 @@ a.mini-stat span {
 }
 
 .badge-sold {
-  background: rgba(148, 163, 184, 0.2);
-  color: #e2e8f0;
-  border: 1px solid rgba(148, 163, 184, 0.45);
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(255, 240, 170, 0.22) 0%, rgba(255, 186, 28, 0.14) 55%, rgba(245, 158, 11, 0.24) 100%);
+  color: #ffd966;
+  border: 1px solid rgba(255, 214, 102, 0.58);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 4px 14px rgba(255, 186, 28, 0.16);
+  text-shadow: 0 0 10px rgba(255, 200, 70, 0.35);
 }
 
-/* ---------- SOLD Greyed-out Product Cards ---------- */
-.product-card.is-sold {
-  background: rgba(20, 18, 42, 0.56);
-  border-color: rgba(148, 163, 184, 0.22);
-  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.22s ease, box-shadow 0.22s ease;
-}
-
+/* ---------- SOLD Showcase Cards (Full Color + Shiny Sold Badge) ---------- */
 .product-card.is-sold .card-media {
-  background: #e2e8f0;
-  transition: background-color 0.22s ease;
+  background: #ffffff;
 }
 
-.product-card.is-sold .card-media img {
-  filter: grayscale(100%) contrast(0.95) brightness(0.9);
-  opacity: 0.76;
-  transition: filter 0.22s ease, opacity 0.22s ease, transform 0.25s ease;
+.product-card.is-sold .card-actions .btn-ghost:first-child {
+  background: linear-gradient(135deg, var(--cyan), #1fa8d6);
+  color: #081124;
+  border-color: transparent;
+  box-shadow: 0 10px 26px rgba(64, 224, 255, 0.25);
 }
 
-.product-card.is-sold .card-body h3 {
-  color: #cbd5e1;
-  transition: color 0.22s ease;
-}
-
-.product-card.is-sold .card-body p,
-.product-card.is-sold .spec-list li {
-  color: #94a3b8;
-  transition: color 0.22s ease;
-}
-
-.product-card.is-sold .spec-list strong {
-  color: #cbd5e1;
-  transition: color 0.22s ease;
-}
-
-.product-card.is-sold .card-actions .btn-ghost {
-  opacity: 0.78;
-  transition: opacity 0.22s ease, border-color 0.16s ease, transform 0.16s ease;
-}
-
-@media (hover: hover) {
-  .product-card.is-sold:hover {
-    background: var(--surface);
-  }
-  .product-card.is-sold:hover .card-media {
-    background: #ffffff;
-  }
-  .product-card.is-sold:hover .card-media img {
-    filter: grayscale(0%) contrast(1) brightness(1);
-    opacity: 1;
-  }
-  .product-card.is-sold:hover .thumb-btn {
-    opacity: 0.92;
-  }
-  .product-card.is-sold:hover .thumb-btn.active,
-  .product-card.is-sold:hover .thumb-btn:hover {
-    opacity: 1;
-  }
-  .product-card.is-sold:hover .thumb-btn img {
-    filter: grayscale(0%);
-  }
-  .product-card.is-sold:hover .card-body h3,
-  .product-card.is-sold:hover .spec-list strong {
-    color: var(--text-main);
-  }
-  .product-card.is-sold:hover .card-body p,
-  .product-card.is-sold:hover .spec-list li {
-    color: var(--text-muted);
-  }
-  .product-card.is-sold:hover .badge-sold {
-    background: rgba(64, 224, 255, 0.14);
-    color: var(--cyan);
-    border-color: rgba(64, 224, 255, 0.42);
-  }
-  .product-card.is-sold:hover .card-actions .btn-ghost {
-    opacity: 1;
-    background: rgba(255, 255, 255, 0.08);
-    border-color: rgba(255, 255, 255, 0.2);
-    color: var(--text-main);
-  }
-  .product-card.is-sold:hover .card-actions .btn-ghost:first-child {
-    background: linear-gradient(135deg, var(--cyan), #1fa8d6);
-    color: #081124;
-    border-color: transparent;
-    box-shadow: 0 10px 26px rgba(64, 224, 255, 0.25);
-  }
-  .product-card.is-sold:hover .card-actions .btn-ghost:hover {
-    border-color: var(--cyan);
-    background: rgba(64, 224, 255, 0.16);
-    color: #ffffff;
-    box-shadow: 0 8px 22px rgba(64, 224, 255, 0.2);
-  }
-  .product-card.is-sold:hover .card-actions .btn-ghost:first-child:hover {
-    background: linear-gradient(135deg, #62e7ff, #2bb4e2);
-    color: #081124;
-    border-color: transparent;
-    box-shadow: 0 10px 28px rgba(64, 224, 255, 0.35);
-  }
+@keyframes soldSheen {
+  0%, 55% { transform: translateX(-160%) skewX(-22deg); }
+  100% { transform: translateX(260%) skewX(-22deg); }
 }
 
 .sold-stamp {
@@ -783,17 +705,39 @@ a.mini-stat span {
   top: 14px;
   right: 14px;
   z-index: 3;
-  background: rgba(15, 23, 42, 0.88);
-  color: #f8fafc;
-  border: 2px solid rgba(248, 250, 252, 0.65);
+  overflow: hidden;
+  background: linear-gradient(135deg, #fff6c4 0%, #ffca3a 42%, #ffba1c 68%, #d97706 100%);
+  color: #16103e;
+  border: 1px solid rgba(255, 248, 214, 0.9);
   font-family: var(--font-mono);
   font-size: 0.78rem;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.14em;
-  padding: 0.3rem 0.75rem;
-  border-radius: 6px;
+  padding: 0.32rem 0.85rem;
+  border-radius: 999px;
   text-transform: uppercase;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 6px 18px rgba(255, 186, 28, 0.38);
+}
+
+.sold-stamp::after,
+.badge-sold::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  left: 0;
+  width: 45%;
+  height: 140%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
+  animation: soldSheen 4.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sold-stamp::after,
+  .badge-sold::after {
+    animation: none;
+    display: none;
+  }
 }
 
 .active-stamp {
@@ -875,10 +819,7 @@ a.mini-stat span {
   transition: border-color 0.15s ease, opacity 0.15s ease;
 }
 
-.product-card.is-sold .thumb-btn img {
-  filter: grayscale(100%);
-  transition: filter 0.22s ease;
-}
+/* live full-color thumbnails across all product cards */
 
 .thumb-btn.active,
 .thumb-btn:hover {
