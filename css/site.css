@@ -673,16 +673,6 @@ a.mini-stat span {
   border: 1px solid rgba(244, 52, 138, 0.4);
 }
 
-.badge-sold {
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(135deg, rgba(255, 240, 170, 0.22) 0%, rgba(255, 186, 28, 0.14) 55%, rgba(245, 158, 11, 0.24) 100%);
-  color: #ffd966;
-  border: 1px solid rgba(255, 214, 102, 0.58);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 4px 14px rgba(255, 186, 28, 0.16);
-  text-shadow: 0 0 10px rgba(255, 200, 70, 0.35);
-}
-
 /* ---------- SOLD Showcase Cards (Full Color + Shiny Sold Badge) ---------- */
 .product-card.is-sold .card-media {
   background: #ffffff;
@@ -706,9 +696,11 @@ a.mini-stat span {
   right: 14px;
   z-index: 3;
   overflow: hidden;
-  background: linear-gradient(135deg, #fff6c4 0%, #ffca3a 42%, #ffba1c 68%, #d97706 100%);
-  color: #16103e;
-  border: 1px solid rgba(255, 248, 214, 0.9);
+  background:
+    linear-gradient(135deg, rgba(255, 240, 170, 0.22) 0%, rgba(255, 186, 28, 0.14) 55%, rgba(245, 158, 11, 0.24) 100%),
+    var(--surface);
+  color: #ffd966;
+  border: 1px solid rgba(255, 214, 102, 0.58);
   font-family: var(--font-mono);
   font-size: 0.78rem;
   font-weight: 800;
@@ -716,11 +708,11 @@ a.mini-stat span {
   padding: 0.32rem 0.85rem;
   border-radius: 999px;
   text-transform: uppercase;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 6px 18px rgba(255, 186, 28, 0.38);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 6px 18px rgba(17, 11, 54, 0.28);
+  text-shadow: 0 0 10px rgba(255, 200, 70, 0.35);
 }
 
-.sold-stamp::after,
-.badge-sold::after {
+.sold-stamp::after {
   content: "";
   position: absolute;
   top: -20%;
@@ -733,8 +725,7 @@ a.mini-stat span {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sold-stamp::after,
-  .badge-sold::after {
+  .sold-stamp::after {
     animation: none;
     display: none;
   }
