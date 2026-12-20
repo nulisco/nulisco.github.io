@@ -378,7 +378,9 @@ img {
   border-color: var(--border);
   color: var(--text-main);
 }
-.btn-ghost:hover { border-color: var(--cyan); }
+@media (hover: hover) {
+  .btn-ghost:hover { border-color: var(--cyan); }
+}
 
 .btn-bmc {
   background: var(--bmc-yellow);
@@ -426,6 +428,27 @@ img {
   border: 1px solid var(--border);
   border-radius: 10px;
   padding: 0.65rem 0.75rem;
+}
+
+a.mini-stat {
+  transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
+}
+
+a.mini-stat span {
+  transition: color 0.16s ease, transform 0.16s ease;
+}
+
+@media (hover: hover) {
+  a.mini-stat:hover {
+    transform: translateY(-2px);
+    background: rgba(64, 224, 255, 0.08);
+    border-color: rgba(64, 224, 255, 0.55);
+    box-shadow: 0 0 0 1px rgba(64, 224, 255, 0.25), 0 10px 24px rgba(64, 224, 255, 0.12);
+  }
+  a.mini-stat:hover span {
+    color: var(--cyan) !important;
+    transform: translateX(3px);
+  }
 }
 
 .mini-stat strong {
@@ -503,12 +526,11 @@ img {
 }
 
 @media (hover: hover) {
-  .card:hover {
-    transform: translateY(-3px);
-    border-color: var(--border-glow);
-  }
+  .card:hover,
   .card-clickable:hover {
-    border-color: rgba(64, 224, 255, 0.45);
+    transform: translateY(-3px);
+    border-color: rgba(64, 224, 255, 0.55);
+    box-shadow: 0 0 0 1px rgba(64, 224, 255, 0.25), var(--shadow-card);
   }
 }
 
