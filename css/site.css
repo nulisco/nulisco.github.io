@@ -673,31 +673,72 @@ a.mini-stat span {
 
 /* ---------- SOLD Greyed-out Product Cards ---------- */
 .product-card.is-sold {
-  background: rgba(20, 18, 42, 0.62);
+  background: rgba(20, 18, 42, 0.56);
   border-color: rgba(148, 163, 184, 0.22);
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.22s ease, box-shadow 0.22s ease;
 }
 
 .product-card.is-sold .card-media {
-  background: #e5e7eb;
+  background: #e2e8f0;
+  transition: background-color 0.22s ease;
 }
 
 .product-card.is-sold .card-media img {
-  filter: grayscale(100%) contrast(0.95) brightness(0.92);
-  opacity: 0.78;
-}
-
-.product-card.is-sold:hover .card-media img {
-  filter: grayscale(72%) contrast(0.98) brightness(0.96);
-  opacity: 0.9;
+  filter: grayscale(100%) contrast(0.95) brightness(0.9);
+  opacity: 0.76;
+  transition: filter 0.22s ease, opacity 0.22s ease, transform 0.25s ease;
 }
 
 .product-card.is-sold .card-body h3 {
   color: #cbd5e1;
+  transition: color 0.22s ease;
 }
 
 .product-card.is-sold .card-body p,
 .product-card.is-sold .spec-list li {
   color: #94a3b8;
+  transition: color 0.22s ease;
+}
+
+.product-card.is-sold .spec-list strong {
+  color: #cbd5e1;
+  transition: color 0.22s ease;
+}
+
+.product-card.is-sold .card-actions .btn-ghost {
+  opacity: 0.78;
+  transition: opacity 0.22s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+
+@media (hover: hover) {
+  .product-card.is-sold:hover {
+    background: var(--surface);
+  }
+  .product-card.is-sold:hover .card-media {
+    background: #ffffff;
+  }
+  .product-card.is-sold:hover .card-media img {
+    filter: grayscale(0%) contrast(1) brightness(1);
+    opacity: 1;
+  }
+  .product-card.is-sold:hover .thumb-btn img {
+    filter: grayscale(0%);
+  }
+  .product-card.is-sold:hover .card-body h3,
+  .product-card.is-sold:hover .spec-list strong {
+    color: var(--text-main);
+  }
+  .product-card.is-sold:hover .card-body p,
+  .product-card.is-sold:hover .spec-list li {
+    color: var(--text-muted);
+  }
+  .product-card.is-sold:hover .badge-sold {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.45);
+  }
+  .product-card.is-sold:hover .card-actions .btn-ghost {
+    opacity: 1;
+  }
 }
 
 .sold-stamp {
@@ -799,6 +840,7 @@ a.mini-stat span {
 
 .product-card.is-sold .thumb-btn img {
   filter: grayscale(100%);
+  transition: filter 0.22s ease;
 }
 
 .thumb-btn.active,
