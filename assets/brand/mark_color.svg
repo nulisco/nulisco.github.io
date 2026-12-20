@@ -6,9 +6,10 @@
       <stop offset="0" stop-color="#FF479B"/><stop offset="1" stop-color="#F4348A"/></linearGradient>
   </defs>
   <circle cx="256" cy="256" r="246" fill="#16103E" stroke="#2D1E78" stroke-width="6"/>
-  <path d="M166 120 L294 322 v70 L166 190 z" fill="url(#kcolorcy)"/>
-  <path d="M256 332 L294 322 v70 z" fill="#0D1E42" opacity="0.28"/>
-  <path d="M118 120 h48 v272 h-48 z" fill="#40E0FF"/>
-  <path d="M294 168 h48 v224 h-48 z" fill="url(#kcolorpk)"/>
-  <rect x="342" y="120" width="48" height="48" fill="#FFBA1C"/>
+  <path d="M170 120 L300 322 v70 L170 190 z" fill="url(#kcolorcy)"/>
+  <path d="M262 332 L300 322 v70 z" fill="#0D1E42" opacity="0.28"/>
+  <path d="M124 120 h46 v272 h-46 z" fill="#40E0FF"/>
+  <path d="M300 158 h46 v234 h-46 z" fill="url(#kcolorpk)"/>
+  <rect x="346" y="120" width="38" height="38" fill="#FFBA1C"/>
+  <path d="M356.8 151V127H365.5Q369.5 127 371.7 128.5Q373.8 129.9 373.8 132.6Q373.8 134.6 372.5 136Q371.2 137.5 369.2 138V138.1Q371.7 138.4 373.3 140Q374.8 141.6 374.8 143.8Q374.8 147.1 372.4 149.1Q370.1 151 366 151ZM362.2 131V136.7H364.5Q366.2 136.7 367.2 135.9Q368.1 135.1 368.1 133.6Q368.1 131 364.2 131ZM362.2 140.7V147H365.1Q367 147 368 146.1Q369.1 145.3 369.1 143.8Q369.1 142.3 368 141.5Q367 140.7 365.1 140.7Z" fill="#F4348A"/>
 </g></svg>
