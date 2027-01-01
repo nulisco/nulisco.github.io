@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Interactive F9 Classic vs 2026 compare sliders
+  // Interactive Classic vs 2027 compare sliders
   document.querySelectorAll('[data-compare]').forEach((box) => {
     const range = box.querySelector('.compare-range');
     const after = box.querySelector('.compare-after');
